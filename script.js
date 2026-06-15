@@ -55,7 +55,7 @@ renderMarkdown(stream);`
     accent: "#fbbf24",
     emoji: "✍️",
     category: "Web App",
-    thumbImage: "assets/images/Markup Logo.png",
+    thumbImage: "assets/images/Markup Logo.webp",
     live: "https://github.com/vivek-kumar-kandu/MARKUP",
     code: "https://github.com/vivek-kumar-kandu/MARKUP",
     codeSnippet: `// Role-based access control
@@ -84,7 +84,7 @@ updateAttendance(studentId, date, status);`
     accent: "#34d399",
     emoji: "🛒",
     category: "Full Stack",
-    thumbImage: "assets/images/Nimfresh Logo.png",
+    thumbImage: "assets/images/Nimfresh Logo.webp",
     live: "https://github.com/vivek-kumar-kandu/nimfresh_kiet",
     code: "https://github.com/vivek-kumar-kandu/nimfresh_kiet",
     codeSnippet: `// Cart management with React hooks
